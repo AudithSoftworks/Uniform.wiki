@@ -23,7 +23,7 @@ bc. <script type='text/javascript'>
   });
 </script>
 
-p. Remember that it is essential to first follow the steps in the Installation section here above.
+Remember that it is essential to first follow the steps in the Installation section here above.
 
 h2. Extra parameters
 
