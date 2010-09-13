@@ -10,7 +10,7 @@ h2. Basic usage
 
 Using Uniform can be quite easy as well. Simply call:
 
-$("select").uniform();
+`$("select").uniform();`
 
 To “uniform” all possible form elements, just do something like this:
 
