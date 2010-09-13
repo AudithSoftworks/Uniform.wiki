@@ -16,15 +16,15 @@ To “uniform” all possible form elements, just do something like this:
 
 $("select, input[type=checkbox], input[type=radio], input[type=file]").uniform();
 
-A complete tag in THE head section of your website can therefore look like this:
+A complete tag in the HEAD section of your site can therefore look like this:
 
-<script type='text/javascript'>
-	// <![CDATA[
-	jQuery(document).ready(function($){
-	$("select, input:checkbox, input:radio, input:file").uniform();
-	});
-	// ]]>
-</script>
+@<script type='text/javascript'>
+// <![CDATA[
+jQuery(document).ready(function($){
+$("select, input:checkbox, input:radio, input:file").uniform();
+});
+// ]]>
+</script>@
 
 Remember that it is essential to first follow the steps in the Installation section here above.
 
