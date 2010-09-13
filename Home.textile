@@ -17,7 +17,7 @@ $("select, input[type=checkbox], input[type=radio], input[type=file]").uniform()
 
 A complete tag in the HEAD section of your site can therefore look like this:
 
-bc.. <script type='text/javascript'>
+bc. <script type='text/javascript'>
   $(function(){
     $("select, input:checkbox, input:radio, input:file").uniform();
   });
