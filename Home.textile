@@ -158,6 +158,14 @@ You can get an array of all the elements that have been Uniformed at any time us
 
 var uniforms = $.uniform.elements;
 
+h2. Customizing CSS
+
+EXAMPLE: Changing the with of the SELECT button.
+
+You need to edit the uniform.default.css or the css file of your uniform theme. First in the SPRITES section of the file look for "selector". You need to change all values which in the uniform.default.css are set there to "right". These are responsible for positioning the right end of the button. Replacing "right" with -360px will make the default button narrower by around 80px.
+
+In the PRESENTATION section below you can control the width of the div and span of the SELECT element.
+
 h2. Tips & tricks
 
 Uniform is supposed to be pretty simple, but there are a few things that can be tricky. Here are some tips that may make your experience simpler:
