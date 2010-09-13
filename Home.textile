@@ -19,11 +19,11 @@ $("select, input[type=checkbox], input[type=radio], input[type=file]").uniform()
 A complete tag in the HEAD section of your site can therefore look like this:
 
 @<script type='text/javascript'>@
-@// <![CDATA[@
-@jQuery(document).ready(function($){@
-@$("select, input:checkbox, input:radio, input:file").uniform();@
-@});@
-@// ]]>@
+  @// <![CDATA[@
+  @jQuery(document).ready(function($){@
+  @$("select, input:checkbox, input:radio, input:file").uniform();@
+  @});@
+  @// ]]>@
 @</script>@
 
 Remember that it is essential to first follow the steps in the Installation section here above.
