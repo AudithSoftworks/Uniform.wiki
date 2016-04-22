@@ -1,25 +1,5 @@
 # Uniform
 
-> A jQuery plugin to make your form controls look how you want them to. Now with HTML-5 attributes!
-
-Works well with jQuery 1.6+, but we've received patches and heard that this works with jQuery 1.3.
-
-[![NPM](https://nodei.co/npm/jquery.uniform.png?downloads=true&downloadRank=true&stars=true)](https://nodei.co/npm/jquery.uniform/)
-
-[![license](https://img.shields.io/github/license/AudithSoftworks/Uniform.svg?maxAge=2592000?style=plastic)](https://github.com/AudithSoftworks/Uniform/blob/master/LICENSE.txt)
-
-## Installation
-
-Installation of Uniform is quite simple. First, make sure you have jQuery installed. Then you’ll want to link to the jquery.uniform.js file and uniform.default.css in the head area of your page.  Here's what your `<head>` tag contents should probably contain:
-
-    <!-- Make sure your CSS file is listed before jQuery -->
-	<link rel="stylesheet" href="uniform.default.css" media="screen" />
-	<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.8/jquery.min.js"></script>
-	<script src="jquery.uniform.js"></script>
-
-This relies upon a copy of jquery.uniform.js, uniform.default.css and the various images all being available on your webserver.
-
-
 ## Basic usage
 
 Using Uniform is easy. Simply tell it what elements to style:
