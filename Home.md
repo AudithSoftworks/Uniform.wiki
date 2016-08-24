@@ -354,7 +354,7 @@ Previously, calls to update() would render all elements with the most recent set
 
 $.uniform.noSelect is no longer exposed and has been updated to version 1.0.3.
 
-$.uniform.restore() does not need to be global; you now can use $('#myId').uniform.restore() instead to just restore some elements.  Same thing for updates.
+$.uniform.restore() does not need to be global; you now can use $.uniform.restore(domElementOrJqueryElement) instead to just restore some elements.  Same thing for updates.
 
 The sprite changed a bit.  The caps for select lists were moved to the left-hand side.  Button theming was added and the file upload images were reordered to match the select list order.  See the theme-kit/README.md file for further reading on this topic.
 
