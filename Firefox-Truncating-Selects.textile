@@ -1,6 +1,6 @@
 Truncating text that is too long for a select element will not put an ellipsis in Firefox.
 
-via [@parsch](https://github.com/parsch):
+via parsch:
 
 I've found a jQuery-plugin to fix the issue:
 
