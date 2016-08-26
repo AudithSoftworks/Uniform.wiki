@@ -12,6 +12,9 @@ Firefox is the only major browser that does not support text-overflow: ellipsis 
 I would keep the CSS too as the plugin works fine for Firefox (and does not disturb Uniform on other browsers: I tested it briefly on Webkit and IE 7&8, all on OS X 10.5.8)
 
 First I apply textOverflow to all spans:
+
 ```$('.selector span').each(function(){ $(this).textOverflow('...', true); });```
+
 ... and the I apply textOverflow everytime something is selected:
+
 ```$('.selector select').change(function(){ $(this).prev().textOverflow('...', true); });```
