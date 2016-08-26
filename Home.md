@@ -257,7 +257,7 @@ Sets the class given to the wrapper div for select elements that are multiselect
 
 This text is what's shown on form submit buttons.  It is very similar to resetDefaultHtml.
 
-    $("input[type='submit']).uniform({resetDefaultHtml: "Submit Form"});
+    $("input[type='submit']).uniform({submitDefaultHtml: "Submit Form"});
 
 ### textareaClass (string)
 
@@ -361,6 +361,6 @@ The sprite changed a bit.  The caps for select lists were moved to the left-hand
 
 ## Reporting Bugs
 
-It sure would be handy if you could create a test page to help illustrate bugs.  When you use the <a href="https://github.com/AudithSoftworks/Uniform/issues">GitHub Issue Tracker</a>, you could clone this [bug template gist](https://gist.github.com/4328659) or use [this jsfiddle](http://jsfiddle.net/fidian/JNCFP/) to help illustrate your point.
+It sure would be handy if you could create a test page to help illustrate bugs.  When you use the <a href="https://github.com/AudithSoftworks/Uniform/issues">GitHub Issue Tracker</a>, you could use [this jsfiddle](https://jsfiddle.net/Shehi/qgLwy8Ln/) to help illustrate your point. Additionally, we have provided some demo pages in ```/demo``` folder for you to use.
 
-Even if you don't do that, all sorts of feedback is welcome, but narrowing down your problem or providing an example would immediately help narrow down the problem quickly.
+Even if you don't use these assets, all sorts of feedback is welcome, but narrowing down your problem or providing an example would immediately help narrow down the problem quickly.
